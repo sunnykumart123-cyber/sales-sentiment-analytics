@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+data/*.csv
+db/*.db
+outputs/plots/*.png
+outputs/exports/*.csv
+outputs/exports/*.parquet
+outputs/exports/*.json
+outputs/exports/*.txt
+outputs/exports/star_schema/
+.streamlit_cache/
